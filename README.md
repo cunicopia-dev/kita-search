@@ -249,4 +249,7 @@ KITA_SEARCH_TEST_OLLAMA=1 KITA_SEARCH_TEST_DSN=... pytest   # + live Ollama
 
 ## License
 
-MIT. See `LICENSE`.
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+If you build on kita-search, keep the NOTICE with your copy.
+
+kita-search is part of [kita](https://github.com/cunicopia-dev/kita), a kit of small parts for building micro-SaaS.

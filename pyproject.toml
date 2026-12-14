@@ -3,7 +3,7 @@ name = "kita-search"
 version = "0.1.0"
 description = "Triple hybrid search in Postgres: tsvector + pg_trgm + pgvector, fused with weighted RRF. Embeddings from a small local model via Ollama, CPU by default."
 readme = "README.md"
-license = "MIT"
+license = "Apache-2.0"
 requires-python = ">=3.10"
 dependencies = ["psycopg[binary]>=3.2"]
 
